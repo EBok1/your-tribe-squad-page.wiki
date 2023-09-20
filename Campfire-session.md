@@ -6,9 +6,13 @@ De positieve feedback die ik heb ontvangen, was dat ik alles van te voren had ge
 
 # Tygo
 
-De samenwerking met dit project ging wel goed, maar verliep in het begin wel stroef. Voor mij had ik meer betrokken moeten zijn (een voorbeeld hiervan is als er iets werd uitgelegd qua code dat ik achter mijn laptop bleef zitten i.p.v. meekijken wat er werd uitgelegd.) Daarnaast zou ik in de toekomst meer mijn mening naar voren laten komen om mij meer gehoord te voelen met een project in teamverband.
+Om te beginnen bij het eerste punt, dat ik goed ideeën genereer: Ik ben van mening dat dit grootendeels ook samen is gebeurd. Tijdens het nadenken over hoe we de squadpage gingen maken zijn we wezen brainstormen over hoe we mogelijk de squadpage leuk en interactief kunnen maken.
 
-De positieve feedback die ik heb ontvangen, was dat ik alles van te voren had gedocumenteerd, waar ik het mee eens ben. Alles wat we als team hebben besproken, geschetst en gebouwd hebben, heb ik in de wiki van onze repository geplaatst met uitleg.
+Bij punt nummer 2, veel CSS gedaan en zag er goed uit!: In onze taakverdeling kwam het een beetje neer op ervaring waardoor CSS een beetje mijn onderdeel werd. Fijn dat het goed is!
+
+En dan als laatst punt nummertje 3, communicatie kon iets beter: Tijdens het werken aan het project werden er veranderingen gemaakt zonder dat het doorgegeven werd, dus soms werd er dubbel werk verricht. Hier kan ik inderdaad transparanter in zijn door gelijk te communiceren als ik iets ga maken, of iets gemaakt heb.
+
+Tot zover mijn reflectie op de feedback!
 
 # Ellenoor
 
