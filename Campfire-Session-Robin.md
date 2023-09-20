@@ -36,5 +36,5 @@ Uiteindelijk is het grootste punt wat ik uit mijn feedback heb gehaald, dat ik m
 
 Daarnaast kan ik in de volgende team opdracht mijzelf iets breder inzetten; ik heb mij bijna exclusief gefocust op javascript, terwijl ik denk dat ik op meer vlakken had kunnen helpen
 
-### Notities Campfire Session
+# Notities Campfire Session
 ![MicrosoftTeams-image](https://github.com/EBok1/your-tribe-squad-page/assets/81151231/9df4878e-a4e6-4444-b51e-901b95af8be6)
