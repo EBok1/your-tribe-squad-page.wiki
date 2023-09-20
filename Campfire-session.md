@@ -1,6 +1,14 @@
-## Robin
+# Ellenoor
 
-### Ronde 1 - Gezamenlijk
+De samenwerking binnen het team ging redelijk. Er had beter gecommuniceerd kunnen worden en mensen hadden meer betrokken kunnen zijn. Het was lastig om samen in een branche te werken, maar dit is goed gegaan. Uiteindelijk zijn we gezamenlijk tot een eind product gekomen waar we tevreden over zijn.
+
+In deze opdracht werd veel code door andere teamleden geschreven, waarbij ik meekeek hoe dit gedaan werd. De feedback die ik heb gekregen is om volgende keer zelf een taak op me te nemen en hiermee aan de slag te gaan. Hier kan je meer van leren.
+
+Wat er goed ging tijdens de opdracht is dat ik betrokken was, andere geholpen heb waar dat nodig was en veel geleerd heb.
+
+# Robin
+
+## Ronde 1 - Gezamenlijk
 
 - Samenwerking ging over het algemeen goed, maar:
   - We werkten in 1 branch, en hier liepen we tegenaan. We hadden veel merge conflicten en de website kon ineens veranderen terwijl je ergens aan werkte.
@@ -19,7 +27,7 @@
   - Beter aangeven wanneer iemand iets verandert heeft
   - Ook beter aangeven wanneer iemand juist iets gaat veranderen
 
-### Ronde 2 - Persoonlijk
+## Ronde 2 - Persoonlijk
 
 Ontvangen feedback:
 - Tops
@@ -29,7 +37,7 @@ Ontvangen feedback:
   - Beter mijn teamgenoten betrekken bij mijn taken. Uitleggen waar ik daadwerkelijk mee bezig ben
     - Uiteindelijk begrijp ik bijvoorbeeld als enige de javascript van ons project, volgende keer beter mijn teamgenoten hierbij betrekken.
 
-### Ronde 3 - Verwerking
+## Ronde 3 - Verwerking
 
 Uiteindelijk is het grootste punt wat ik uit mijn feedback heb gehaald, dat ik mijn teamgenoten beter moet betrekken bij waar ik mee bezig ben. Ik heb relatief veel ervaring vergeleken met mijn teamgenoten, en dit kan ik goed gebruiken. Echter moet ik er dan wel rekening mee houden dat ik mijn teamgenoten hierbij niet achterlaat, en dat ik ervoor zorg dat de code die ik schrijf ook door hen te begrijpen valt.
 
