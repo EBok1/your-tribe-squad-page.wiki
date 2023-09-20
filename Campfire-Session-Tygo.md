@@ -1,1 +1,1 @@
-![MicrosoftTeams-image](https://github.com/EBok1/your-tribe-squad-page/assets/144010858/619ceecf-9aa3-4122-8659-f1db1684ba8e)
+![MicrosoftTeams-image](https://github.com/EBok1/your-tribe-squad-page/assets/144010858/4cfa2b72-7323-453c-9dfa-caf6a89c2f69)
