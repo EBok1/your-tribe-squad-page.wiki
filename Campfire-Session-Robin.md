@@ -28,7 +28,6 @@ Ontvangen feedback:
 - Tips
   - Beter mijn teamgenoten betrekken bij mijn taken. Uitleggen waar ik daadwerkelijk mee bezig ben
     - Uiteindelijk begrijp ik bijvoorbeeld als enige de javascript van ons project, volgende keer beter mijn teamgenoten hierbij betrekken.
-![MicrosoftTeams-image](https://github.com/EBok1/your-tribe-squad-page/assets/81151231/87f616e5-f84f-4bb7-a893-8f8e04828280)
 
 ### Ronde 3 - Verwerking
 
