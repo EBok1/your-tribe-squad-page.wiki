@@ -19,7 +19,7 @@
   - Beter aangeven wanneer iemand iets verandert heeft
   - Ook beter aangeven wanneer iemand juist iets gaat veranderen
 
-# Ronde 2 - Persoonlijk
+### Ronde 2 - Persoonlijk
 
 Ontvangen feedback:
 - Tops
