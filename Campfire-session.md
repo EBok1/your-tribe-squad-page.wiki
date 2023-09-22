@@ -15,11 +15,11 @@ En dan als laatst punt nummertje 3, communicatie kon iets beter: Tijdens het wer
 Tot zover mijn reflectie op de feedback!
 
 # Ellenoor
-- Wat ging er goed: We hebben beslissingen overlegt en zijn gezamenlijk tot een mooi eindproduct gekomen waar we tevreden over zijn.  
-- Wat kon er beter: De samenwerking binnen het team ging wel goed. Er had beter gecommuniceerd kunnen worden en mensen hadden meer betrokken kunnen zijn. Het was lastig om samen in een branche te werken, maar dit is goed gedaan. 
+Wat ging er goed: We hebben beslissingen overlegt en zijn gezamenlijk tot een mooi eindproduct gekomen waar we tevreden over zijn.  
+
+Wat kon er beter: De samenwerking binnen het team ging wel goed. Er had beter gecommuniceerd kunnen worden en mensen hadden meer betrokken kunnen zijn. Het was lastig om samen in een branche te werken, maar dit is goed gedaan. 
 
 * Gekregen feedback: 
-
 
 In deze opdracht werd veel code door andere teamleden geschreven, waarbij ik meekeek hoe dit gedaan werd. De feedback die ik heb gekregen is om volgende keer zelf een taak op me te nemen en hiermee aan de slag te gaan. Hier kan ik nog meer van leren.
 Wat er goed ging tijdens de opdracht is dat ik betrokken was, andere geholpen heb waar dat nodig was en veel geleerd heb.
