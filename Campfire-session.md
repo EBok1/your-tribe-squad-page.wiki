@@ -19,10 +19,13 @@ Tot zover mijn reflectie op de feedback!
 - Wat kon er beter: De samenwerking binnen het team ging wel goed. Er had beter gecommuniceerd kunnen worden en mensen hadden meer betrokken kunnen zijn. Het was lastig om samen in een branche te werken, maar dit is goed gedaan. 
 
 * Gekregen feedback: 
+
+
 In deze opdracht werd veel code door andere teamleden geschreven, waarbij ik meekeek hoe dit gedaan werd. De feedback die ik heb gekregen is om volgende keer zelf een taak op me te nemen en hiermee aan de slag te gaan. Hier kan ik nog meer van leren.
 Wat er goed ging tijdens de opdracht is dat ik betrokken was, andere geholpen heb waar dat nodig was en veel geleerd heb.
 
 * Gegeven feedback: 
+
 Tijdens de campfire session hebben we ieder feedback aan elkaar gegeven. Mijn feedback aan Robin was om de andere uit het team wat meer te betrekken bij zijn taken. Zo kan de rest ook leren van van zijn geschreven code. 
 Mijn feedback aan Tristan was om wat meer betrokken te zijn in het team en om vaker zijn mening te geven over bepaalde dingen.
 Mijn feedback aan Tygo was dat hij iets beter had communiceren over waar hij mee bezig was.  
