@@ -31,6 +31,7 @@ Mijn feedback aan Tristan was om wat meer betrokken te zijn in het team en om va
 Mijn feedback aan Tygo was dat hij iets beter had communiceren over waar hij mee bezig was.  
 
 * Verwerking:
+
 Wat ik uit mijn feedback kan halen is dat ik volgende keer zelf meer moet proberen en hier ook zelf uit probeer te komen. Ik moet mij realiseren dat ik door te doen meer kan leren dan alleen meekijken bij de rest. In de volgende team opdracht zou ik mijzelf breder in kunnen zetten door meer taken uit te voeren.  
 
 
